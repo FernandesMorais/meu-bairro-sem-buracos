@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Bairro Sem Buracos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Meu Bairro Sem Buracos</h1>
+            <p>Peixinhos - Olinda/PE</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="apresentacao">
+            <h2>Vamos melhorar nossas ruas?</h2>
+            <p>
+                Encontrou um buraco em alguma rua de Peixinhos?
+                Registre aqui e ajude a identificar os problemas
+                das vias do nosso bairro.
+            </p>
+        </section>
+
+        <section class="formulario">
+            <h2>Registrar ocorrência</h2>
+
+            <form id="formOcorrencia">
+
+                <label for="endereco">Endereço do problema:</label>
+                <input
+                    type="text"
+                    id="endereco"
+                    placeholder="Digite a rua e o número"
+                    required
+                >
+
+                <label for="descricao">Descrição do problema:</label>
+                <textarea
+                    id="descricao"
+                    placeholder="Descreva onde está o buraco..."
+                    required
+                ></textarea>
+
+                <label for="foto">Foto do buraco:</label>
+                <input
+                    type="file"
+                    id="foto"
+                    accept="image/*"
+                    required
+                >
+
+                <button type="submit">Enviar ocorrência</button>
+
+            </form>
+            <section class="lista-ocorrencias">
+            <h2>Ocorrências registradas</h2>
+            <div id="listaOcorrencias">
+                Carregando ocorrências...
+            </div>
+            
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto de Atividade Extensionista II</p>
+        <p>Desenvolvido para a comunidade de Peixinhos - Olinda/PE</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
